@@ -9,3 +9,6 @@ In shared repositories, syncing branches regularly with `main` reduces integrati
 ## Example Commands
 - `git switch -c feature/branching`
 - `git branch -d feature/branching`
+
+## Tip
+Delete merged local and remote feature branches after pull requests are merged.

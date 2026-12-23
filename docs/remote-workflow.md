@@ -31,4 +31,4 @@ It makes sharing changes easier.
 It helps developers stay updated.
 Conclusion
 
-Remote workflow helps developers work together even when they are in different locations. It makes sharing code and managing teamwork easier.
+Remote workflow helps developers work together even when they are in different and various locations. It makes sharing code and managing teamwork easier.This is done by Ruhama

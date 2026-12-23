@@ -1,3 +1,3 @@
 # team-git-handbook
 
-Team Members : Saron (Contributor)
+team members: Ruhama(contributor), SELAM (MAINTAINER), Saron (Contributor)

@@ -1,3 +1,4 @@
 # team-git-handbook
 
-team members: Ruhama(contributor)
+HEAD
+team members: Ruhama(contributor), SELAM (MAINTAINER)

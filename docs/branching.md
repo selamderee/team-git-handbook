@@ -1,3 +1,4 @@
+
 # Git Branching
 
 Branching lets developers isolate new features, bug fixes, or experiments from the main codebase.

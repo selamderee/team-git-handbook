@@ -8,4 +8,7 @@ In the 2000s, methodologies became popular because they focused on teamwork,cust
 
 Example Commands
 a. git log --oneline --all , this shows commit history of all branches
+eg. git log- oneline may show :
+8aed19e (HEAD -> feature/introduction) Add introduction page
+6e0f1a5 (origin/main, origin/HEAD, main) Initial commit
 b. git log --oneline , this shows project history in short, one-line format

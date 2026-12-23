@@ -12,3 +12,11 @@ In shared repositories, syncing branches regularly with `main` reduces integrati
 
 ## Tip
 Delete merged local and remote feature branches after pull requests are merged.
+## Software Professionalism & Accreditation
+
+Software professionalism and accreditation shape how engineers build systems that affect public safety and trust.
+1. Accountability: Engineers must own their changes, document decisions clearly, and respond to peer review responsibly.
+2. Standards & Verification: Following coding conventions, testing, and structured reviews reduces defects before code reaches users.
+3. Accreditation: Accredited programs verify baseline technical education, helping ensure graduates enter the field with core competencies.
+4. Risks of Neglect: Skipping reviews or ignoring standards can cause outages, security breaches, and financial or physical harm.
+5. Continuous Growth: Maintaining up-to-date skills and ethical judgment keeps software reliable as tools and threats evolve.
